@@ -156,7 +156,7 @@ controllers:
         image:
           repository: ghcr.io/juniorjpdj/containers/openssl-kubectl
           pullPolicy: Always
-          tag: 1.36.1-r11@sha256:2c770758769bf92bb829273a6c20fbb9967bb24c1cfeda104d3516b7403670e4
+          tag: 1.36.1-r12@sha256:32c6d6cd228a13877689b9fd2b958821f699c6ea527fa8e882b8e699c6311525
         command:
           - /usr/local/bin/cert-gen.sh
         env:
