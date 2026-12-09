@@ -2,7 +2,7 @@ apiVersion: v2
 name: searxng
 description: Free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.
 type: application
-version: 0.2.11
+version: 0.2.12
 # renovate: image=docker.io/searxng/searxng
 appVersion: 2026.12.6-fb4f59582
 kubeVersion: ">=1.22.0-0"
@@ -14,7 +14,7 @@ keywords:
 dependencies:
   - name: common
     repository: https://bjw-s-labs.github.io/helm-charts
-    version: 5.3.0
+    version: 5.4.0
   - name: valkey
     repository: https://valkey.io/valkey-helm/
     version: 1.1.1
