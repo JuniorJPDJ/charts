@@ -9,7 +9,7 @@ image:
   repository: ghcr.io/justarchinet/archisteamfarm
   pullPolicy: Always
   # renovate: datasource=github-releases depName=JustArchiNET/ArchiSteamFarm versioning=loose
-  tag: "7.0.0.11@sha256:8488d47359ff76cfc1b4b4d748538df3e5a0f8b49619573a82bd0e837e756f3e"
+  tag: "7.0.0.12@sha256:926f516f7353f6f032ad5dc2d20008356a6b9e4ee35e8202969e721382416c0a"
 
 configs:
 # This allows injecting json configs from yaml values
