@@ -2,9 +2,9 @@ apiVersion: v2
 name: searxng
 description: Free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.
 type: application
-version: 0.2.12
+version: 0.2.13
 # renovate: image=docker.io/searxng/searxng
-appVersion: 2026.12.6-fb4f59582
+appVersion: 2026.12.18-f1f69fe65
 kubeVersion: ">=1.22.0-0"
 keywords:
   - search
