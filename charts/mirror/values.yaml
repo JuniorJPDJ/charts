@@ -61,7 +61,7 @@ rsyncJobDefaults:
   image:
     repository: ghcr.io/juniorjpdj/containers/rsync
     pullPolicy: Always
-    tag: 3.5.2-r2@sha256:6c4f7efc855da3ed67a3376f236a6fbc7349919c4fdb2d9df9ef985b5ee9bd7b
+    tag: 3.5.2-r3@sha256:9b49a69b29bcc0648223aad6e6330c89b475ea0baa0572af4c84d2c3da54d51e
 
 syncrepoJobDefaults:
   image:
@@ -138,7 +138,7 @@ controllers:
         image:
           repository: ghcr.io/juniorjpdj/containers/rsync
           pullPolicy: Always
-          tag: 3.5.2-r2@sha256:6c4f7efc855da3ed67a3376f236a6fbc7349919c4fdb2d9df9ef985b5ee9bd7b
+          tag: 3.5.2-r3@sha256:9b49a69b29bcc0648223aad6e6330c89b475ea0baa0572af4c84d2c3da54d51e
         securityContext:
           capabilities:
             drop:
