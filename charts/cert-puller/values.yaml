@@ -25,7 +25,7 @@ containerConfig:
     runAsGroup: 1000
   image:
     repository: ghcr.io/juniorjpdj/containers/openssl-kubectl
-    tag: 1.36.8-r1@sha256:d3f1905946ac75935ca8e639aa1942b8eddbec4011cdd1be9dacacc6f16ab229
+    tag: 1.37.4-r1@sha256:79dbcc1ec63d37216825cfafcb47f68c04207237b17f3e1d71638afc36736fe9
     pullPolicy: Always
 
 serviceAccount:
