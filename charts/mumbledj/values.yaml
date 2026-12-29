@@ -11,7 +11,7 @@ replicas: 1
 image:
   repository: ghcr.io/juniorjpdj/mumbledj
   pullPolicy: Always
-  tag: latest@sha256:267d15973d19a5cbba75c6128c89304d3ba98098c944e50538da0b4652061d14
+  tag: latest@sha256:10587836b492b2215bf54e1f8b6e355bd50ae5c0022e0ee8fadd80d04c6ee75b
 
 
 config:
