@@ -36,7 +36,7 @@ controllers:
         image:
           repository: docker.io/searxng/searxng
           pullPolicy: Always
-          tag: 2026.12.23-d8ac114e2@sha256:a6f95ea67004427b18973163bebc6d4e43fe845cfa52710a0145490bf7721884
+          tag: 2026.12.29-520f91eae@sha256:3acf92d20ca26cbeb1763c996aab1d231721b33bd7b2ff46320609b880edc9f6
         securityContext:
           capabilities:
             drop:
