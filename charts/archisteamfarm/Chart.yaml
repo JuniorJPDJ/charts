@@ -2,9 +2,9 @@ apiVersion: v2
 name: archisteamfarm
 description: C# application with primary purpose of farming Steam cards from multiple accounts simultaneously.
 type: application
-version: 0.2.3
+version: 0.2.4
 # renovate: datasource=github-releases depName=JustArchiNET/ArchiSteamFarm versioning=loose
-appVersion: 7.0.0.12
+appVersion: 7.0.1.10
 kubeVersion: ">=1.22.0-0"
 keywords:
   - rss
